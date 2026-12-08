@@ -1,0 +1,22 @@
+test_aes256_roundtrip (test.test_aes256_extended.TestAES256.test_aes256_roundtrip) ... ok
+test_constant_source (test.test_aes256_extended.TestAES256.test_constant_source) ... ok
+test_insufficient_bits (test.test_aes256_extended.TestAES256.test_insufficient_bits) ... ok
+test_invalid_key_size (test.test_aes256_extended.TestAES256.test_invalid_key_size) ... ok
+test_key_length (test.test_aes256_extended.TestAES256.test_key_length) ... ok
+test_reference_key (test.test_aes256_extended.TestAES256.test_reference_key) ... ok
+test_same_seed_reproducibility (test.test_aes256_extended.TestAES256.test_same_seed_reproducibility) ... ok
+test_tampered_ciphertext (test.test_aes256_extended.TestAES256.test_tampered_ciphertext) ... ok
+test_wrong_key (test.test_aes256_extended.TestAES256.test_wrong_key) ... ok
+test_wrong_nonce (test.test_aes256_extended.TestAES256.test_wrong_nonce) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.055s
+
+OK
+
+Original: QRNG AES-256 Testing
+Decrypted: QRNG AES-256 Testing
+
+Key length: 32 bytes
+
+Same seed produces same demo key

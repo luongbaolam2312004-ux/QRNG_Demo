@@ -1,0 +1,73 @@
+test_encrypt_decrypt_roundtrip (test_crypto_demo.TestCryptoDemo.test_encrypt_decrypt_roundtrip) ... ok
+test_invalid_key_length_is_rejected (test_crypto_demo.TestCryptoDemo.test_invalid_key_length_is_rejected) ... ok
+test_modified_ciphertext_is_rejected (test_crypto_demo.TestCryptoDemo.test_modified_ciphertext_is_rejected) ... ok
+test_wrong_key_is_rejected (test_crypto_demo.TestCryptoDemo.test_wrong_key_is_rejected) ... ok
+test_demo_key_encryption_pipeline (test_crypto_pipeline.TestCryptoPipeline.test_demo_key_encryption_pipeline) ... ok
+test_reference_key_encryption_pipeline (test_crypto_pipeline.TestCryptoPipeline.test_reference_key_encryption_pipeline) ... ok
+test_create_experiment_report (test_reporting.TestReporting.test_create_experiment_report) ... ok
+test_reject_nan_in_report (test_reporting.TestReporting.test_reject_nan_in_report) ... ok
+test_reject_non_dictionary_report (test_reporting.TestReporting.test_reject_non_dictionary_report) ... ok
+test_reject_zero_raw_bits (test_reporting.TestReporting.test_reject_zero_raw_bits) ... ok
+test_save_and_load_json_report (test_reporting.TestReporting.test_save_and_load_json_report) ... ok
+test_balanced_source (test_simulator.TestQuantumSimulator.test_balanced_source) ... ok
+test_biased_source (test_simulator.TestQuantumSimulator.test_biased_source) ... ok
+test_generate_bits (test_simulator.TestQuantumSimulator.test_generate_bits) ... ok
+test_reproducibility (test_simulator.TestQuantumSimulator.test_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.054s
+
+OK
+Test 1 bits conversion: Passed!
+
+Test 2 Reject invalid bit: Passed!
+
+Test 3 Save and load bitstream: Passed!
+
+Test 4 Reject empty bitstream: Passed!
+
+Test 1 passed: balanced bitstream
+
+Test 2 passed: constant bitstream
+
+
+Balanced source:
+n_bits: 100000
+n_zeros: 50257
+n_ones: 49743
+p_zero: 0.50257
+p_one: 0.49743
+shannon_entropy: 0.9999809422031318
+estimated_min_entropy: 0.99260354014907
+adjacent_correlation: -0.0002763271985914452
+
+
+
+Biased source:
+n_bits: 100000
+n_zeros: 40156
+n_ones: 59844
+p_zero: 0.40156
+p_one: 0.59844
+shannon_entropy: 0.9718558246471365
+estimated_min_entropy: 0.7407214860505413
+adjacent_correlation: 0.00010813321958711847
+
+All evaluation tests passed!
+
+Test 1 passed: AES-128 key length = 16 bytes
+Test 2 passed: AES-256 key length = 32 bytes
+Test 3 passed: insufficient bits rejected
+Test 4 passed: reference key length = 16 bytes
+All key generator tests passed!
+Test 1 Passed!
+Test 2 passed
+Test 3 passed
+Test 4 passed
+
+Balanced ratio: 0.49743
+
+Biased ratio: 0.69969
+
+Number of bits: 1000
+First 20 bits: [0 1 0 0 1 0 0 0 1 1 1 0 0 0 1 1 0 1 0 0]

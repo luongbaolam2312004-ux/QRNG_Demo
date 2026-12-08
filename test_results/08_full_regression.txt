@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/hoangphuc-20233583/QRNG_Demo/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hoangphuc-20233583/QRNG_Demo
+collecting ... collected 30 items
+
+test/test_aes256_extended.py::TestAES256::test_aes256_roundtrip PASSED   [  3%]
+test/test_aes256_extended.py::TestAES256::test_constant_source PASSED    [  6%]
+test/test_aes256_extended.py::TestAES256::test_insufficient_bits PASSED  [ 10%]
+test/test_aes256_extended.py::TestAES256::test_invalid_key_size PASSED   [ 13%]
+test/test_aes256_extended.py::TestAES256::test_key_length PASSED         [ 16%]
+test/test_aes256_extended.py::TestAES256::test_reference_key PASSED      [ 20%]
+test/test_aes256_extended.py::TestAES256::test_same_seed_reproducibility PASSED [ 23%]
+test/test_aes256_extended.py::TestAES256::test_tampered_ciphertext PASSED [ 26%]
+test/test_aes256_extended.py::TestAES256::test_wrong_key PASSED          [ 30%]
+test/test_aes256_extended.py::TestAES256::test_wrong_nonce PASSED        [ 33%]
+test/test_crypto_demo.py::TestCryptoDemo::test_encrypt_decrypt_roundtrip PASSED [ 36%]
+test/test_crypto_demo.py::TestCryptoDemo::test_invalid_key_length_is_rejected PASSED [ 40%]
+test/test_crypto_demo.py::TestCryptoDemo::test_modified_ciphertext_is_rejected PASSED [ 43%]
+test/test_crypto_demo.py::TestCryptoDemo::test_wrong_key_is_rejected PASSED [ 46%]
+test/test_crypto_pipeline.py::TestCryptoPipeline::test_demo_key_encryption_pipeline PASSED [ 50%]
+test/test_crypto_pipeline.py::TestCryptoPipeline::test_reference_key_encryption_pipeline PASSED [ 53%]
+test/test_randomness_extended.py::TestRandomness::test_alternating_source PASSED [ 56%]
+test/test_randomness_extended.py::TestRandomness::test_balanced_source PASSED [ 60%]
+test/test_randomness_extended.py::TestRandomness::test_biased_source PASSED [ 63%]
+test/test_randomness_extended.py::TestRandomness::test_constant_source PASSED [ 66%]
+test/test_randomness_extended.py::TestRandomness::test_processed_source PASSED [ 70%]
+test/test_reporting.py::TestReporting::test_create_experiment_report PASSED [ 73%]
+test/test_reporting.py::TestReporting::test_reject_nan_in_report PASSED  [ 76%]
+test/test_reporting.py::TestReporting::test_reject_non_dictionary_report PASSED [ 80%]
+test/test_reporting.py::TestReporting::test_reject_zero_raw_bits PASSED  [ 83%]
+test/test_reporting.py::TestReporting::test_save_and_load_json_report PASSED [ 86%]
+test/test_simulator.py::TestQuantumSimulator::test_balanced_source PASSED [ 90%]
+test/test_simulator.py::TestQuantumSimulator::test_biased_source PASSED  [ 93%]
+test/test_simulator.py::TestQuantumSimulator::test_generate_bits PASSED  [ 96%]
+test/test_simulator.py::TestQuantumSimulator::test_reproducibility PASSED [100%]
+
+============================== 30 passed in 0.52s ==============================
