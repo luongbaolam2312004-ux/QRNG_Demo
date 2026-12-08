@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/hoangphuc-20233583/QRNG_Demo/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hoangphuc-20233583/QRNG_Demo
+collecting ... collected 15 items
+
+test/test_crypto_demo.py::TestCryptoDemo::test_encrypt_decrypt_roundtrip PASSED [  6%]
+test/test_crypto_demo.py::TestCryptoDemo::test_invalid_key_length_is_rejected PASSED [ 13%]
+test/test_crypto_demo.py::TestCryptoDemo::test_modified_ciphertext_is_rejected PASSED [ 20%]
+test/test_crypto_demo.py::TestCryptoDemo::test_wrong_key_is_rejected PASSED [ 26%]
+test/test_crypto_pipeline.py::TestCryptoPipeline::test_demo_key_encryption_pipeline PASSED [ 33%]
+test/test_crypto_pipeline.py::TestCryptoPipeline::test_reference_key_encryption_pipeline PASSED [ 40%]
+test/test_reporting.py::TestReporting::test_create_experiment_report PASSED [ 46%]
+test/test_reporting.py::TestReporting::test_reject_nan_in_report PASSED  [ 53%]
+test/test_reporting.py::TestReporting::test_reject_non_dictionary_report PASSED [ 60%]
+test/test_reporting.py::TestReporting::test_reject_zero_raw_bits PASSED  [ 66%]
+test/test_reporting.py::TestReporting::test_save_and_load_json_report PASSED [ 73%]
+test/test_simulator.py::TestQuantumSimulator::test_balanced_source PASSED [ 80%]
+test/test_simulator.py::TestQuantumSimulator::test_biased_source PASSED  [ 86%]
+test/test_simulator.py::TestQuantumSimulator::test_generate_bits PASSED  [ 93%]
+test/test_simulator.py::TestQuantumSimulator::test_reproducibility PASSED [100%]
+
+============================== 15 passed in 0.42s ==============================

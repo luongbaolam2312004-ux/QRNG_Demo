@@ -1,0 +1,31 @@
+test_alternating_source (test.test_randomness_extended.TestRandomness.test_alternating_source) ... ok
+test_balanced_source (test.test_randomness_extended.TestRandomness.test_balanced_source) ... ok
+test_biased_source (test.test_randomness_extended.TestRandomness.test_biased_source) ... ok
+test_constant_source (test.test_randomness_extended.TestRandomness.test_constant_source) ... ok
+test_processed_source (test.test_randomness_extended.TestRandomness.test_processed_source) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.032s
+
+OK
+
+Alternating source
+Frequency p-value: 1.0
+Runs p-value: 0.0
+
+Balanced source
+Frequency p-value: 0.10407507380526124
+Runs p-value: 0.9278293253631461
+
+Biased source
+Frequency p-value: 0.0
+
+Constant source
+Frequency p-value: 0.0
+Runs p-value: None
+
+Processed source
+Raw bits: 100000
+Processed bits: 20883
+Frequency p-value: 0.14425944221098813
+Runs p-value: 0.35781550662350825

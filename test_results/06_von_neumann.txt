@@ -1,0 +1,104 @@
+============================================================
+Input probability : 0.1
+Raw bits          : 100000
+Processed bits    : 8916
+Raw P(1)          : 0.099160
+Processed P(1)    : 0.5012337371018394
+Raw entropy       : 0.466327
+Processed entropy : 0.9999956081224199
+Retention         : 8.916%
+Expected retention: 9.000%
+============================================================
+Input probability : 0.3
+Raw bits          : 100000
+Processed bits    : 20925
+Raw P(1)          : 0.299350
+Processed P(1)    : 0.5011230585424133
+Raw entropy       : 0.880495
+Processed entropy : 0.9999963607684326
+Retention         : 20.925%
+Expected retention: 21.000%
+============================================================
+Input probability : 0.4
+Raw bits          : 100000
+Processed bits    : 23919
+Raw P(1)          : 0.397790
+Processed P(1)    : 0.5016514068313893
+Raw entropy       : 0.969643
+Processed entropy : 0.999992131109936
+Retention         : 23.919%
+Expected retention: 24.000%
+============================================================
+Input probability : 0.5
+Raw bits          : 100000
+Processed bits    : 24971
+Raw P(1)          : 0.497430
+Processed P(1)    : 0.503784389892275
+Raw entropy       : 0.999981
+Processed entropy : 0.9999586761830661
+Retention         : 24.971%
+Expected retention: 25.000%
+============================================================
+Input probability : 0.6
+Raw bits          : 100000
+Processed bits    : 24034
+Raw P(1)          : 0.598440
+Processed P(1)    : 0.5044520262960805
+Raw entropy       : 0.971856
+Processed entropy : 0.9999428092601177
+Retention         : 24.034%
+Expected retention: 24.000%
+============================================================
+Input probability : 0.7
+Raw bits          : 100000
+Processed bits    : 20883
+Raw P(1)          : 0.699690
+Processed P(1)    : 0.5050519561365704
+Raw entropy       : 0.881670
+Processed entropy : 0.9999263570687538
+Retention         : 20.883%
+Expected retention: 21.000%
+============================================================
+Input probability : 0.8
+Raw bits          : 100000
+Processed bits    : 15899
+Raw P(1)          : 0.800810
+Processed P(1)    : 0.507516195987169
+Raw entropy       : 0.720305
+Processed entropy : 0.9998369889352536
+Retention         : 15.899%
+Expected retention: 16.000%
+============================================================
+Input probability : 0.9
+Raw bits          : 100000
+Processed bits    : 9027
+Raw P(1)          : 0.899570
+Processed P(1)    : 0.5067021158745985
+Raw entropy       : 0.470357
+Processed entropy : 0.9998703891362211
+Retention         : 9.027%
+Expected retention: 9.000%
+============================================================
+Input probability : 0.0
+Raw bits          : 100000
+Processed bits    : 0
+Raw P(1)          : 0.000000
+Processed P(1)    : N/A
+Raw entropy       : 0.000000
+Processed entropy : N/A
+Retention         : 0.000%
+Expected retention: 0.000%
+============================================================
+Input probability : 1.0
+Raw bits          : 100000
+Processed bits    : 0
+Raw P(1)          : 1.000000
+Processed P(1)    : N/A
+Raw entropy       : 0.000000
+Processed entropy : N/A
+Retention         : 0.000%
+Expected retention: 0.000%
+============================================================
+EXPERIMENT COMPLETED
+Total experiments: 10
+Saved: test_results/von_neumann_results.csv
